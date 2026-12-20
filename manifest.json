@@ -50,20 +50,20 @@
   "viewingDirection": "left-to-right",
   "sequences": [
     {
-      "@id": "https://archivum-1921.github.io/archive-document/manifest.json#sequence",
+      "@id": "https://archivum-1921.github.io/archive-document/manifest.json?sequence=1",
       "@type": "sc:Sequence",
       "viewingDirection": "left-to-right",
       "viewingHint": "individuals",
       "canvases": [
         {
-          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-25",
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=25",
           "@type": "sc:Canvas",
           "label": "Лист 25",
           "width": 1254,
           "height": 2048,
           "images": [
             {
-              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-25",
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json?annotation=25",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
@@ -73,19 +73,19 @@
                 "width": 1254,
                 "height": 2048
               },
-              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-25"
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=25"
             }
           ]
         },
         {
-          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-26",
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=26",
           "@type": "sc:Canvas",
           "label": "Лист 26",
           "width": 1198,
           "height": 2048,
           "images": [
             {
-              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-26",
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json?annotation=26",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
@@ -95,19 +95,19 @@
                 "width": 1198,
                 "height": 2048
               },
-              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-26"
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=26"
             }
           ]
         },
         {
-          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-27",
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=27",
           "@type": "sc:Canvas",
           "label": "Лист 27",
           "width": 1223,
           "height": 2048,
           "images": [
             {
-              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-27",
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json?annotation=27",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
@@ -117,19 +117,19 @@
                 "width": 1223,
                 "height": 2048
               },
-              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-27"
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=27"
             }
           ]
         },
         {
-          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-28",
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=28",
           "@type": "sc:Canvas",
           "label": "Лист 28",
           "width": 1248,
           "height": 2048,
           "images": [
             {
-              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-28",
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json?annotation=28",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
@@ -139,19 +139,19 @@
                 "width": 1248,
                 "height": 2048
               },
-              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-28"
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=28"
             }
           ]
         },
         {
-          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-29",
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=29",
           "@type": "sc:Canvas",
           "label": "Лист 29",
           "width": 1281,
           "height": 2048,
           "images": [
             {
-              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-29",
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json?annotation=29",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
@@ -161,19 +161,19 @@
                 "width": 1281,
                 "height": 2048
               },
-              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-29"
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=29"
             }
           ]
         },
         {
-          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-30",
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=30",
           "@type": "sc:Canvas",
           "label": "Лист 30",
           "width": 1248,
           "height": 2048,
           "images": [
             {
-              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-30",
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json?annotation=30",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
@@ -183,7 +183,7 @@
                 "width": 1248,
                 "height": 2048
               },
-              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-30"
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json?canvas=30"
             }
           ]
         }
