@@ -1,0 +1,193 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://archivum-1921.github.io/archive-document/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Докладная записка о совещании по вопросу об эвакуированных из Польши имуществе и архивах (1921 г.)",
+  "description": "Представитель Главархива сообщает о совещании по вопросу об эвакуированных из Польши имуществе и архивах. Он оспаривает предложение учитывать все документы центральных учреждений, касающиеся Польши, и излагает замечания к проекту циркуляра. Особое внимание уделено архивам Виленской и Гродненской губерний.",
+  "metadata": [
+    {
+      "label": "Заголовок в рукописи",
+      "value": "Докладная записка"
+    },
+    {
+      "label": "Вид документа",
+      "value": "Докладная записка. Развёрнутый заголовок составлен редактором."
+    },
+    {
+      "label": "Дата",
+      "value": "1921 г. Число и месяц требуют уточнения (л. 30)."
+    },
+    {
+      "label": "Автор",
+      "value": "Представитель Главархива на совещании. Подпись на л. 30 требует уточнения."
+    },
+    {
+      "label": "Адресат",
+      "value": "Заведующий Главным управлением архивным делом"
+    },
+    {
+      "label": "Язык",
+      "value": "Русский"
+    },
+    {
+      "label": "Объём",
+      "value": "6 листов (л. 25–30)"
+    },
+    {
+      "label": "Исторический контекст",
+      "value": "В ходе мирных переговоров в Риге обсуждалось возвращение архивов. Автор ссылается на статью 16 предварительного мирного договора. Окончательное решение ему ещё неизвестно (л. 27)."
+    },
+    {
+      "label": "Воспроизведение",
+      "value": "Цифровые фотографии рукописи. JPEG без пересжатия."
+    },
+    {
+      "label": "Место хранения и архивный шифр",
+      "value": "По фотографиям не установлены."
+    }
+  ],
+  "thumbnail": "https://archivum-1921.github.io/archive-document/images/page-25.jpg",
+  "viewingDirection": "left-to-right",
+  "sequences": [
+    {
+      "@id": "https://archivum-1921.github.io/archive-document/manifest.json#sequence",
+      "@type": "sc:Sequence",
+      "viewingDirection": "left-to-right",
+      "viewingHint": "individuals",
+      "canvases": [
+        {
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-25",
+          "@type": "sc:Canvas",
+          "label": "Лист 25",
+          "width": 1254,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-25",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://archivum-1921.github.io/archive-document/images/page-25.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1254,
+                "height": 2048
+              },
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-25"
+            }
+          ]
+        },
+        {
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-26",
+          "@type": "sc:Canvas",
+          "label": "Лист 26",
+          "width": 1198,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-26",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://archivum-1921.github.io/archive-document/images/page-26.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1198,
+                "height": 2048
+              },
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-26"
+            }
+          ]
+        },
+        {
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-27",
+          "@type": "sc:Canvas",
+          "label": "Лист 27",
+          "width": 1223,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-27",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://archivum-1921.github.io/archive-document/images/page-27.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1223,
+                "height": 2048
+              },
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-27"
+            }
+          ]
+        },
+        {
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-28",
+          "@type": "sc:Canvas",
+          "label": "Лист 28",
+          "width": 1248,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-28",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://archivum-1921.github.io/archive-document/images/page-28.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1248,
+                "height": 2048
+              },
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-28"
+            }
+          ]
+        },
+        {
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-29",
+          "@type": "sc:Canvas",
+          "label": "Лист 29",
+          "width": 1281,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-29",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://archivum-1921.github.io/archive-document/images/page-29.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1281,
+                "height": 2048
+              },
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-29"
+            }
+          ]
+        },
+        {
+          "@id": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-30",
+          "@type": "sc:Canvas",
+          "label": "Лист 30",
+          "width": 1248,
+          "height": 2048,
+          "images": [
+            {
+              "@id": "https://archivum-1921.github.io/archive-document/manifest.json#annotation-30",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://archivum-1921.github.io/archive-document/images/page-30.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1248,
+                "height": 2048
+              },
+              "on": "https://archivum-1921.github.io/archive-document/manifest.json#canvas-30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
